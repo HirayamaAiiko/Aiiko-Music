@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/now_playing.png" alt="Aiiko Music - Now Playing" width="100%">
+  <img src="images/bg_001.png" alt="Aiiko Music - Now Playing" width="100%">
 </p>
 
 <h1 align="center">Aiiko Music</h1>
