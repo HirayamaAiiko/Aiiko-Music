@@ -19,7 +19,7 @@
 </p>
 
 ---
-# UPDATES - NEWS
+# PREPARING FOR THE RELEASE OF v2
 
 ## Features
 
